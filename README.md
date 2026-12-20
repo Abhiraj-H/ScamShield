@@ -6,6 +6,18 @@ A working scam triage and recovery preparation app for Indian families. Paste a 
 
 See [the 14-point security checklist](docs/SECURITY-CHECKLIST.md) and [operations runbook](docs/RUNBOOK.md). Production authentication and auditing fail closed until configured. Native Gemini tool-calling is verified locally. The prototype source is published at [Abhiraj-H/ScamShield](https://github.com/Abhiraj-H/ScamShield). The FA RAG and Vercel update is in this checkout; public runtime deployment remains unverified.
 
+## Explore the interface
+
+[Open the demo](https://scamshield-lake.vercel.app/) and try a fictional payment request. Avoid entering personal identifiers or real payment details.
+
+![ScamShield message review screen](interface.jpg)
+
+
+```mermaid
+flowchart LR
+    A[Message or OCR text] --> B[Rule checks] --> C[Evidence and verdict] --> D[Editable drafts] --> E[User review]
+```
+
 ## Quick start
 
 Requires Node.js 24 and Python 3.12+. The web UI and FastAPI service use the **same JavaScript analysis engine**; they do not duplicate scoring logic.
